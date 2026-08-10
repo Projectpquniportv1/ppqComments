@@ -37,6 +37,7 @@ const messageMe = async (req, res) => {
 
 
 
+        console.log("Message received!");
         res.send("Message received!");
     } catch (error) {
         console.error("Error processing message:", error.message);
